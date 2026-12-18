@@ -109,7 +109,7 @@ Choose your browser to get started.
 <img src="https://capsule-render.vercel.app/api?type=waving&height=145&color=0:171329,50:5865F2,100:A78BFA&text=Discord%2B&fontColor=ffffff&fontSize=38&fontAlignY=35&animation=twinkling" width="100%" alt="Discord+" />
 
 <p align="center">
-  <a href="https://github.com/Cozynxis/Discord-"><img src="https://raw.githubusercontent.com/Cozynxis/Discord-/main/assets/icons/icon-128.png" width="88" height="88" alt="Discord+ logo" /></a>
+  <a href="https://github.com/Cozynxis/Discord-Plus"><img src="https://raw.githubusercontent.com/Cozynxis/Discord-Plus/main/assets/icons/icon-128.png" width="88" height="88" alt="Discord+ logo" /></a>
 </p>
 
 <p align="center">
@@ -124,8 +124,8 @@ A free browser extension with additional features, custom themes, gradients, acc
 ![Beta](https://img.shields.io/badge/Public_Beta-A78BFA?style=flat-square&logoColor=white)
 ![MIT](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
 
-[![View Source Code](https://img.shields.io/badge/View_Source_Code-21262D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cozynxis/Discord-)
-[![Website](https://img.shields.io/badge/Project_Website-5865F2?style=for-the-badge&logo=githubpages&logoColor=white)](https://cozynxis.github.io/Discord-/)
+[![View Source Code](https://img.shields.io/badge/View_Source_Code-21262D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cozynxis/Discord-Plus)
+[![Website](https://img.shields.io/badge/Project_Website-5865F2?style=for-the-badge&logo=githubpages&logoColor=white)](https://cozynxis.github.io/Discord-Plus/)
 
 ---
 

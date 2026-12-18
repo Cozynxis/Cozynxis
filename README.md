@@ -104,6 +104,53 @@ Choose your browser to get started.
 
 ---
 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=145&color=0:171329,50:5865F2,100:A78BFA&text=Discord%2B&fontColor=ffffff&fontSize=38&fontAlignY=35&animation=twinkling" width="100%" alt="Discord+" />
+
+<img src="https://raw.githubusercontent.com/Cozynxis/Discord-/main/assets/icons/icon-128.png" width="76" alt="Discord+ logo" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2400&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=Your+Discord.+Your+way.;More+features.+More+personalization.;Make+Discord+Web+your+own." alt="Discord+ features" />
+
+A free browser extension that enhances Discord Web with additional features, custom themes, gradients, accent colors and quality-of-life improvements.
+
+![Browser Extension](https://img.shields.io/badge/Browser_Extension-5865F2?style=flat-square&logo=googlechrome&logoColor=white)
+![Beta](https://img.shields.io/badge/Public_Beta-A78BFA?style=flat-square&logoColor=white)
+![MIT](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
+
+[![View Source Code](https://img.shields.io/badge/View_Source_Code-21262D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cozynxis/Discord-)
+[![Website](https://img.shields.io/badge/Project_Website-5865F2?style=for-the-badge&logo=githubpages&logoColor=white)](https://cozynxis.github.io/Discord-/)
+
+---
+
+**INSTALL DISCORD+**
+
+<table width="100%">
+<tr>
+<td align="center" width="33%">
+<img src="https://cdn.jsdelivr.net/gh/alrra/browser-logos@main/src/chrome/chrome_64x64.png" width="48" alt="Chrome" /><br>
+<b>Chrome</b><br><br>
+<a href="https://chromewebstore.google.com/search/Discord%2B"><img src="https://img.shields.io/badge/In_Review-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome release in review" /></a>
+</td>
+<td align="center" width="33%">
+<img src="https://cdn.jsdelivr.net/gh/alrra/browser-logos@main/src/edge/edge_64x64.png" width="48" alt="Edge" /><br>
+<b>Edge</b><br><br>
+<img src="https://img.shields.io/badge/SOON-64748B?style=for-the-badge" alt="Coming soon" />
+</td>
+<td align="center" width="33%">
+<img src="https://cdn.jsdelivr.net/gh/alrra/browser-logos@main/src/firefox/firefox_64x64.png" width="48" alt="Firefox" /><br>
+<b>Firefox</b><br><br>
+<img src="https://img.shields.io/badge/SOON-64748B?style=for-the-badge" alt="Coming soon" />
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=55&color=0:171329,50:5865F2,100:A78BFA" width="100%" alt="" />
+
+</div>
+
+---
+
 ### 📬 Contact
 
 <div align="center">
